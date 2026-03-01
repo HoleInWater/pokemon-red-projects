@@ -1,0 +1,51 @@
+class Z80_data_maps_objects_SafariZoneCenterRestHouse:
+    def __init__(self):
+        self.A = 0
+        self.B = 0
+        self.C = 0
+        self.D = 0
+        self.E = 0
+        self.H = 0
+        self.L = 0
+        self.HL = 0
+        self.DE = 0
+        self.BC = 0
+        self.memory = [0] * 65536
+
+    def run(self):
+        # 	object_const_def
+
+        # 	const_export SAFARIZONECENTERRESTHOUSE_GIRL
+
+        # 	const_export SAFARIZONECENTERRESTHOUSE_SCIENTIST
+
+        # 
+
+        # LABEL: SafariZoneCenterRestHouse_Object
+        # 	db $a ; border block
+
+        # 
+
+        # 	def_warp_events
+
+        # 	warp_event  2,  7, SAFARI_ZONE_CENTER, 9
+
+        # 	warp_event  3,  7, SAFARI_ZONE_CENTER, 9
+
+        # 
+
+        # 	def_bg_events
+
+        # 
+
+        # 	def_object_events
+
+        # 	object_event  3,  2, SPRITE_GIRL, STAY, DOWN, TEXT_SAFARIZONECENTERRESTHOUSE_GIRL
+
+        # 	object_event  1,  4, SPRITE_SCIENTIST, WALK, UP_DOWN, TEXT_SAFARIZONECENTERRESTHOUSE_SCIENTIST
+
+        # 
+
+        # 	def_warps_to SAFARI_ZONE_CENTER_REST_HOUSE
+
+
